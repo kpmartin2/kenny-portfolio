@@ -1,14 +1,15 @@
 # Kenny Martin Job Search Tracker
 
-**Target:** Creative Lead / Senior Creative Account Manager / Senior Creative Manager / Senior Art Director roles
+**Target:** Creative Lead / Senior Creative Account Manager / Senior Creative Manager / Senior Art Director / Associate Creative Director / Creative Director roles
 **Stretch Target:** Associate Creative Director / Creative Director
 **Location:** Twin Cities (Minneapolis/St. Paul)
+**Remote:** Open to remote-eligible roles as fallback
 **Minimum Salary:** $80K
 **Work Arrangement:** Hybrid preferred
 **Preference:** In-house creative teams (open to agencies)
 **Industry:** Open
 **Company Size:** Open
-**Status:** Active
+**Status:** Active — refreshed June 21, 2026
 
 ## Profile Summary
 - **Current Role:** Senior Creative Account Manager at Adtaxi (Sept 2021–Present)
@@ -23,13 +24,17 @@
 
 ## Opportunities
 
-| Company | Role | Source | Status | Notes | Date Added |
-|---------|------|--------|--------|-------|------------|
-| Target | Lead Creative Strategist | Live search evidence, LinkedIn / Built In / ZipRecruiter / Ladders | Prioritize | Strongest Twin Cities hit found on 2026-04-24, Minneapolis, salary evidence surfaced at $92K-$166K | 2026-04-24 |
-| Target | Senior Creative Strategist | Live search evidence, FlexJobs snippet | Monitor | Local-adjacent Target creative strategy lead, comp not confirmed in snippet | 2026-04-24 |
-| Target | Lead Change Manager, Creative Enablement | Live search evidence, Target Workday result | Secondary | Creative-operations adjacent, worth keeping on radar if pure creative-lead volume stays thin | 2026-04-24 |
-| Liftoff | Senior Creative Strategist | Built In Minnesota | Remote fallback | Telecommute role, $99K-$125K, good salary-fit backup outside strict Twin Cities lane | 2026-04-24 |
-| Walker Sands | Account Director | Built In Minnesota | Remote fallback | Related account/creative leadership track, $100K-$104.5K | 2026-04-24 |
+| Company | Role | Location | Comp | Status | Source | Date Added |
+|---------|------|----------|------|--------|--------|------------|
+| Target | Lead Creative Strategist | Minneapolis, MN | $92K–$166K | Prioritize — apply | Target careers, Glassdoor, SimplyHired | 2026-04-24 |
+| Target | Social & Editorial Content, Lead ACD | Minneapolis, MN | $95K–$171K | Prioritize — apply | Target careers, Glassdoor | 2026-06-21 |
+| Duke Cannon Supply Co. | Associate Creative Director | Minneapolis, MN | $104K–$159K | Prioritize — apply | Duke Cannon careers, ZipRecruiter | 2026-06-21 |
+| Target | Senior Creative Strategist (Remote Eligible) | Minneapolis/Remote | $71K–$128K | Apply — parallel | Target careers | 2026-04-24 |
+| Bold Orange | Creative Director (Art Director) | Minneapolis–St. Paul | $107K–$160K | Investigate | ZipRecruiter, Indeed, Glassdoor | 2026-06-21 |
+| Fast Horse | Associate Creative Director (Social) | Minneapolis, MN | TBD | Investigate | ZipRecruiter | 2026-06-21 |
+| Liftoff | Senior Creative Strategist | Remote | $99K–$125K | Remote fallback | Built In Minnesota | 2026-04-24 |
+| ServiceNow | Associate Creative Director, Events | Remote | $114K–$156K | Remote fallback | Built In Minnesota | 2026-04-24 |
+| Walker Sands | Account Director | Remote | $100K–$105K | Remote fallback | Built In Minnesota | 2026-04-24 |
 
 ---
 
@@ -45,17 +50,35 @@
 | Date | Activity | Result |
 |------|----------|--------|
 | 2026-04-18 | Refreshed role positioning, headline guidance, LinkedIn about draft, and cover note template | See `materials-refresh-2026-04-18.md` |
-| 2026-04-24 | Refreshed Twin Cities creative-role research with a fresh live search pass | See `openings-2026-04-24.md`; strongest local hit was Target `Lead Creative Strategist` in Minneapolis |
+| 2026-04-24 | Refreshed Twin Cities creative-role research with a fresh live search pass | See `openings-2026-04-24.md`; strongest local hit was Target Lead Creative Strategist |
+| 2026-06-21 | Full job search refresh via Brave web search | See `openings-2026-06-21.md`; found 4 new leads (Target ACD, Duke Cannon ACD, Bold Orange CD, Fast Horse ACD); market volume up |
 
 ---
 
 ## Immediate Next Actions
 
-- Add Kenny's LinkedIn profile URL and align headline with the refreshed positioning
-- Create one achievement-focused resume variant once quantified outcomes are available
-- Apply or save `Target, Lead Creative Strategist` first, then monitor Target's creative-strategy lane twice weekly
-- Add 5 to 10 target contacts across agencies and in-house teams
-- Expand searches to `Creative Strategist`, `Brand Creative Lead`, and `Account Director` if exact local title volume stays thin
+1. **Apply to Target Lead Creative Strategist** — top priority, still actively posted
+2. **Apply to Target Social & Editorial Content Lead ACD** — stretch title, excellent comp range
+3. **Apply to Duke Cannon ACD** — local brand, strong salary, ACD title
+4. **Investigate Bold Orange Creative Director role** — determine if art-direction-first or broader creative leadership
+5. **Check Colle McVoy careers page** for senior creative/account openings
+6. **Set up LinkedIn job alerts** for ACD, Creative Director, and Creative Strategist in Minneapolis
+7. **Consider an ACD/CD-targeted resume variant** — emphasize creative direction and team leadership over pure account management
+8. **Add 5–10 networking contacts** across Target in-house, Bold Orange, Colle McVoy, and other local agencies
+
+---
+
+## Agencies to Monitor
+
+| Agency | Careers Page | Last Checked | Notes |
+|--------|-------------|--------------|-------|
+| Target (in-house) | https://corporate.target.com/careers/job-search/states/minnesota | 2026-06-21 | 3+ creative leadership roles open |
+| Bold Orange | https://www.indeed.com/cmp/Bold-Orange/jobs/l-Minneapolis,-MN | 2026-06-21 | 12+ open roles, actively growing |
+| Colle McVoy | https://www.collemcvoy.com/careers | 2026-06-21 | Top Workplace; check for senior roles |
+| Carmichael Lynch | https://carmichaellynch.com | 2026-06-21 | Monitor for senior creative openings |
+| Fast Horse | ZipRecruiter / direct | 2026-06-21 | ACD role spotted |
+| Periscope | LinkedIn | — | Monitor |
+| Fallon | LinkedIn | — | Monitor |
 
 ---
 
@@ -64,4 +87,7 @@
 - Portfolio: https://papakpmartin.github.io/kenny-portfolio/
 - LinkedIn: add profile URL
 - Materials refresh: [materials-refresh-2026-04-18.md](./materials-refresh-2026-04-18.md)
-- Target companies: Agencies, in-house creative teams, marketing departments
+- Built In Minneapolis (creative/marketing): https://builtin.com/jobs/minneapolis-saint-paul/marketing
+- Glassdoor Minneapolis creative: https://www.glassdoor.com/Job/minneapolis-creative-jobs-SRCH_IL.0,11_IC1142551_KO12,20.htm
+- Indeed Minneapolis creative director: https://www.indeed.com/q-creative-director-l-minneapolis,-mn-jobs.html
+- ZipRecruiter Minneapolis creative: https://www.ziprecruiter.com/Jobs/Creative/-in-Minneapolis,MN

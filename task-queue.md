@@ -5,39 +5,20 @@ Active work queue for the project.
 Historical implementation notes live in `progress-log.md`.
 Durable project decisions live in `decisions.md`.
 
-## Queued: Behance Resource Capture
+## Active: Job Search Refresh
 
-Source profile: https://www.behance.net/kennethmartinii1
+**Status:** Refreshed June 21, 2026 — see `job-search/openings-2026-06-21.md` and `job-search/tracker.md`
 
-Status: queued (pending go-ahead while inspiration review continues)
-Owner: fullstack
-Priority: high
+### Next Actions
+1. Apply to Target Lead Creative Strategist
+2. Apply to Target Social & Editorial Content Lead ACD
+3. Apply to Duke Cannon ACD
+4. Investigate Bold Orange Creative Director role
+5. Check Colle McVoy careers page
+6. Set up LinkedIn job alerts (ACD, CD, Creative Strategist — Minneapolis)
+7. Consider ACD/CD-targeted resume variant
+8. Add 5–10 networking contacts
 
-### Objective
-Capture and organize all reusable project resources from the Behance profile into a clean local asset library for portfolio rebuild work.
-
-### Deliverables
-1. `projects/kenny-portfolio/assets/` organized by project slug
-2. `projects/kenny-portfolio/assets-manifest.md` with:
-   - source URL
-   - local filename/path
-   - media type
-   - resolution/size (when available)
-   - notes (hero candidate, thumbnail candidate, etc.)
-3. `projects/kenny-portfolio/extraction-log.md` with what succeeded/failed and any manual follow-up needed
-
-### Folder convention
-- `projects/kenny-portfolio/assets/<project-slug>/images/`
-- `projects/kenny-portfolio/assets/<project-slug>/video/`
-- `projects/kenny-portfolio/assets/<project-slug>/docs/`
-
-### Selection tags (for downstream design/build)
-- `hero`
-- `gallery`
-- `detail`
-- `process`
-- `cover`
-
-### Notes
-- Rights confirmed by user (all works are their own).
-- Prefer highest practical quality and preserve original filenames where possible.
+### Completed
+- ~~Behance Resource Capture~~ — done
+- ~~April 2026 job search refresh~~ — superseded by June 2026
