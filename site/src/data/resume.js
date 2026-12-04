@@ -12,7 +12,7 @@ export const resume = {
     {
       role: 'Senior Creative Account Manager',
       company: 'Adtaxi',
-      meta: 'Sept 2021–Present · Full-time · Minneapolis, MN (Remote)',
+      meta: 'Sept 2021–Nov 2026 · Full-time · Minneapolis, MN (Remote)',
       summary:
         'Lead end-to-end creative development for cross-channel campaigns spanning paid social, display, CTV, video, digital out-of-home, and print.',
       bullets: [
