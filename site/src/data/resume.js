@@ -14,15 +14,15 @@ export const resume = {
       company: 'Adtaxi',
       meta: 'Sept 2021–Nov 2026 · Full-time · Minneapolis, MN (Remote)',
       summary:
-        'Lead end-to-end creative development for cross-channel campaigns spanning paid social, display, CTV, video, digital out-of-home, and print.',
+        'Led end-to-end creative development for cross-channel campaigns spanning paid social, display, CTV, video, digital out-of-home, and print.',
       bullets: [
-        'Own creative execution from intake through launch across multiple verticals.',
-        'Partner directly with clients to align campaign goals, timelines, and approvals.',
-        'Design ad concepts and write copy using Adobe Photoshop and Adobe Premiere Pro.',
-        'Coordinate production handoffs and maintain proof QA standards before release.',
-        'Build platform-ready mockups in Meta Creative Hub and Snapchat Creator Hub.',
-        'Track workflow and delivery status in Google Sheets and Monday.com.',
-        'Train teammates on creative production process and quality expectations.',
+        'Owned creative execution from intake through launch across multiple verticals.',
+        'Partnered directly with clients to align campaign goals, timelines, and approvals.',
+        'Designed ad concepts and wrote copy using Adobe Photoshop and Adobe Premiere Pro.',
+        'Coordinated production handoffs and maintained proof QA standards before release.',
+        'Built platform-ready mockups in Meta Creative Hub and Snapchat Creator Hub.',
+        'Tracked workflow and delivery status in Google Sheets and Monday.com.',
+        'Trained teammates on creative production process and quality expectations.',
       ],
     },
     {
